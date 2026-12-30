@@ -6,7 +6,7 @@
 
 **One-sentence goal:** Teach **how many kilograms remain until the next whole credit** under a fixed `kgPerCredit` policy — pure math, unit-tested — without claiming to be a live sustainability oracle.
 
-The repository name is historical. The code is a remainder lab.
+The repository name is historical. The code is a remainder lab: a **lab and educational example**, not a live oracle, registry or issuance service.
 
 ## Locked scene
 
